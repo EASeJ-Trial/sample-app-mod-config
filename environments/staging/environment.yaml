@@ -37,7 +37,7 @@ app:
   # is allocated to the application; and so on.  
   resources:
     # The vCPU number for the application. If not set, it defaults to 1 vCPU. 
-    # The max number of vCPU that can be requested is 14.
+    # The max number of vCPU that can be requested is 2 for an EASeJ trial.
     cpu: 1
 
   # Set a list of environment variables for the application. Environment 
